@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Maaş ve Prim Otomasyonu">
+    <test name="Test 1">
+        <classes>
+            <class name="TestNGHi"/>
+        </classes>
+    </test>
+</suite>
